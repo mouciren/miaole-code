@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>谁还不会喵代码</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Primary: Google Fonts --><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&amp;family=LXGW+WenKai:wght@300;400;700&amp;family=Ma+Shan+Zheng&amp;family=Uncial+Antiqua&amp;display=swap" rel="stylesheet">
+<!-- Fallback: China-accessible mirror via jsDelivr -->
+<link href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgwwenkai@1.0.0/dist/LXGWWenKai-Regular/result.css" rel="stylesheet" onerror="this.remove()">
+<style>.ma-shan-zheng { font-family: 'Ma Shan Zheng', cursive; }</style>
+<style>
+/* ========================================
+   CSS DESIGN SYSTEM — Cozy Cottage 暖炉猫窝风
+   ======================================== */
+
+:root {
+  --bg-primary: #fef7e0;
+  --bg-secondary: #faf0d7;
+  --card-bg: #fffef5;
+  --color-primary: #c08552;
+  --color-accent: #e8793e;
+  --color-text: #3d2b1f;
+  --color-text-muted: #8b7355;
+  --color-magic: #f4c542;
+  --color-magic-soft: #fef0d0;
+  --shadow-warm: rgba(184, 115, 51, 0.12);
+  --shadow-md: rgba(184, 115, 51, 0.18);
+  --shadow-lg: rgba(184, 115, 51, 0.25);
+  --font-title: 'Ma Shan Zheng', 'Noto Serif SC', 'Songti SC', 'STSong', 'LXGW WenKai', Georgia, '华文宋体', serif;
+  --font-body: 'LXGW WenKai', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
+  --font-decor: 'Caveat', cursive;
+  --font-magic: 'Uncial Antiqua', 'Ma Shan Zheng', cursive;
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --radius-full: 50%;
+  --max-width: 780px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+
+/* ── Magic Wand Cursor ── */
+html, html * { cursor: url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%20%3Cdefs%3E%20%3Cfilter%20id%3D%22glow%22%3E%3CfeGaussianBlur%20stdDeviation%3D%221%22%20result%3D%22blur%22%2F%3E%3CfeMerge%3E%3CfeMergeNode%20in%3D%22blur%22%2F%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22%2F%3E%3C%2FfeMerge%3E%3C%2Ffilter%3E%20%3C%2Fdefs%3E%20%3C!--%20wand%20stick%20--%3E%20%3Cline%20x1%3D%2228%22%20y1%3D%2228%22%20x2%3D%2210%22%20y2%3D%226%22%20stroke%3D%22%238B6914%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%2F%3E%20%3C!--%20star%20tip%20--%3E%20%3Cpolygon%20points%3D%2210%2C1%2011.5%2C5%2015%2C6%2011.5%2C7%2010%2C11%208.5%2C7%205%2C6%208.5%2C5%22%20fill%3D%22%23F4C542%22%20filter%3D%22url(%23glow)%22%2F%3E%20%3C!--%20tiny%20sparkles%20--%3E%20%3Ccircle%20cx%3D%224%22%20cy%3D%224%22%20r%3D%221%22%20fill%3D%22%23F4C542%22%20opacity%3D%220.8%22%2F%3E%20%3Ccircle%20cx%3D%2214%22%20cy%3D%223%22%20r%3D%220.7%22%20fill%3D%22%23E8793E%22%20opacity%3D%220.6%22%2F%3E%20%3Ccircle%20cx%3D%227%22%20cy%3D%2210%22%20r%3D%220.6%22%20fill%3D%22%23F4C542%22%20opacity%3D%220.7%22%2F%3E%20%3C%2Fsvg%3E') 10 6, auto !important; }
+html a, html button, html .card, html .module-tag, html input[type="text"],
+html input[type="date"], html select, html .source-toggle, html .move-btn,
+html .btn, html .btn-secondary { cursor: url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%20%3Cdefs%3E%20%3Cfilter%20id%3D%22glow%22%3E%3CfeGaussianBlur%20stdDeviation%3D%221%22%20result%3D%22blur%22%2F%3E%3CfeMerge%3E%3CfeMergeNode%20in%3D%22blur%22%2F%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22%2F%3E%3C%2FfeMerge%3E%3C%2Ffilter%3E%20%3C%2Fdefs%3E%20%3C!--%20wand%20stick%20--%3E%20%3Cline%20x1%3D%2228%22%20y1%3D%2228%22%20x2%3D%2210%22%20y2%3D%226%22%20stroke%3D%22%238B6914%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%2F%3E%20%3C!--%20star%20tip%20--%3E%20%3Cpolygon%20points%3D%2210%2C1%2011.5%2C5%2015%2C6%2011.5%2C7%2010%2C11%208.5%2C7%205%2C6%208.5%2C5%22%20fill%3D%22%23F4C542%22%20filter%3D%22url(%23glow)%22%2F%3E%20%3C!--%20tiny%20sparkles%20--%3E%20%3Ccircle%20cx%3D%224%22%20cy%3D%224%22%20r%3D%221%22%20fill%3D%22%23F4C542%22%20opacity%3D%220.8%22%2F%3E%20%3Ccircle%20cx%3D%2214%22%20cy%3D%223%22%20r%3D%220.7%22%20fill%3D%22%23E8793E%22%20opacity%3D%220.6%22%2F%3E%20%3Ccircle%20cx%3D%227%22%20cy%3D%2210%22%20r%3D%220.6%22%20fill%3D%22%23F4C542%22%20opacity%3D%220.7%22%2F%3E%20%3C%2Fsvg%3E') 10 6, pointer !important; }
+html input[type="text"]:focus, html input[type="date"]:focus { cursor: url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%20%3Cdefs%3E%20%3Cfilter%20id%3D%22glow%22%3E%3CfeGaussianBlur%20stdDeviation%3D%221%22%20result%3D%22blur%22%2F%3E%3CfeMerge%3E%3CfeMergeNode%20in%3D%22blur%22%2F%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22%2F%3E%3C%2FfeMerge%3E%3C%2Ffilter%3E%20%3C%2Fdefs%3E%20%3C!--%20wand%20stick%20--%3E%20%3Cline%20x1%3D%2228%22%20y1%3D%2228%22%20x2%3D%2210%22%20y2%3D%226%22%20stroke%3D%22%238B6914%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%2F%3E%20%3C!--%20star%20tip%20--%3E%20%3Cpolygon%20points%3D%2210%2C1%2011.5%2C5%2015%2C6%2011.5%2C7%2010%2C11%208.5%2C7%205%2C6%208.5%2C5%22%20fill%3D%22%23F4C542%22%20filter%3D%22url(%23glow)%22%2F%3E%20%3C!--%20tiny%20sparkles%20--%3E%20%3Ccircle%20cx%3D%224%22%20cy%3D%224%22%20r%3D%221%22%20fill%3D%22%23F4C542%22%20opacity%3D%220.8%22%2F%3E%20%3Ccircle%20cx%3D%2214%22%20cy%3D%223%22%20r%3D%220.7%22%20fill%3D%22%23E8793E%22%20opacity%3D%220.6%22%2F%3E%20%3Ccircle%20cx%3D%227%22%20cy%3D%2210%22%20r%3D%220.6%22%20fill%3D%22%23F4C542%22%20opacity%3D%220.7%22%2F%3E%20%3C%2Fsvg%3E') 10 6, text !important; }
+
+/* ── Sparkle Trail ── */
+.cursor-sparkle {
+  position: fixed; pointer-events: none; z-index: 9999;
+  width: 4px; height: 4px; border-radius: 50%;
+  animation: sparkleFade 0.7s ease-out forwards;
+}
+@keyframes sparkleFade {
+  0%   { opacity: 0.9; transform: scale(1) translate(0, 0); }
+  100% { opacity: 0; transform: scale(0) translate(var(--sx), var(--sy)); }
+}
+
+html, body {
+  height: 100%; overflow: hidden;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--bg-primary);
+}
+
+/* ── Paper Texture + Vignette ── */
+body::before {
+  content: '';
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background:
+    /* paper fiber */
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(139,115,85,0.02) 2px, rgba(139,115,85,0.02) 4px),
+    repeating-linear-gradient(90deg, transparent, transparent 3px, rgba(139,115,85,0.015) 3px, rgba(139,115,85,0.015) 6px),
+    /* warm spots */
+    radial-gradient(ellipse at 25% 20%, rgba(244,197,66,0.04) 0%, transparent 50%),
+    radial-gradient(ellipse at 75% 65%, rgba(232,121,62,0.03) 0%, transparent 50%),
+    /* vignette */
+    radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(139,115,85,0.12) 100%);
+}
+/* ── Magic sparkle layer ── */
+body::after {
+  content: '';
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background:
+    radial-gradient(1px 1px at 15% 25%, rgba(244,197,66,0.6), transparent),
+    radial-gradient(1px 1px at 28% 60%, rgba(244,197,66,0.4), transparent),
+    radial-gradient(1.5px 1.5px at 40% 15%, rgba(244,197,66,0.5), transparent),
+    radial-gradient(1px 1px at 55% 75%, rgba(232,121,62,0.4), transparent),
+    radial-gradient(1.5px 1.5px at 70% 35%, rgba(244,197,66,0.5), transparent),
+    radial-gradient(1px 1px at 82% 55%, rgba(244,197,66,0.3), transparent),
+    radial-gradient(1px 1px at 90% 20%, rgba(244,197,66,0.5), transparent),
+    radial-gradient(1.5px 1.5px at 12% 80%, rgba(232,121,62,0.4), transparent),
+    radial-gradient(1px 1px at 62% 88%, rgba(244,197,66,0.3), transparent),
+    radial-gradient(1px 1px at 35% 42%, rgba(244,197,66,0.35), transparent),
+    radial-gradient(1.5px 1.5px at 48% 8%, rgba(244,197,66,0.4), transparent),
+    radial-gradient(1px 1px at 8% 48%, rgba(232,121,62,0.3), transparent);
+  animation: sparkleDrift 8s ease-in-out infinite;
+}
+@keyframes sparkleDrift {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+/* ── Candle Glow ── */
+.candle-glow {
+  position: fixed; top: -140px; left: 50%; transform: translateX(-50%);
+  width: 700px; height: 360px; pointer-events: none; z-index: 0;
+  background:
+    radial-gradient(ellipse at 50% 55%, rgba(254,240,208,0.9) 0%, rgba(254,240,208,0.4) 20%, transparent 55%),
+    radial-gradient(ellipse at 50% 55%, rgba(244,197,66,0.2) 0%, transparent 30%);
+  animation: candleBreath 3s ease-in-out infinite;
+}
+
+/* ── Floating Stars ── */
+.floating-stars { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+.floating-star {
+  position: absolute; width: 3px; height: 3px;
+  background: var(--color-magic); border-radius: 50%;
+  animation: floatStar linear infinite;
+  opacity: 0;
+}
+@keyframes floatStar {
+  0%   { opacity: 0; transform: translateY(100vh) scale(0); }
+  10%  { opacity: 0.8; }
+  90%  { opacity: 0.2; }
+  100% { opacity: 0; transform: translateY(-10vh) scale(1); }
+}
+@keyframes candleBreath {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+/* ── Fireplace Warmth ── */
+.fireplace-warmth {
+  position: fixed; bottom: -60px; left: 50%; transform: translateX(-50%);
+  width: 500px; height: 200px; pointer-events: none; z-index: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(232,121,62,0.08) 0%, transparent 70%);
+}
+
+/* ── App Container ── */
+.app-container {
+  position: relative; z-index: 1;
+  max-width: var(--max-width); margin: 0 auto;
+  height: 100vh; display: flex; flex-direction: column;
+  padding: 0 20px;
+}
+
+/* ── Progress Candles ── */
+.progress-bar {
+  display: flex; align-items: center; justify-content: center;
+  gap: 6px; padding: 14px 0 8px; flex-shrink: 0;
+}
+.progress-candle {
+  width: 28px; height: 8px; border-radius: 4px;
+  background: #e8d5c0; transition: all 0.5s ease;
+}
+.progress-candle.done { background: var(--color-accent); box-shadow: 0 0 8px rgba(232,121,62,0.5); }
+.progress-candle.active { background: var(--color-magic); box-shadow: 0 0 12px rgba(244,197,66,0.6); animation: candleFlicker 0.8s ease-in-out infinite; }
+@keyframes candleFlicker {
+  0%, 100% { box-shadow: 0 0 10px rgba(244,197,66,0.5); }
+  50% { box-shadow: 0 0 18px rgba(244,197,66,0.8); }
+}
+
+/* ── Slide System ── */
+.slide-container {
+  flex: 1; position: relative; overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+}
+.slide {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 20px 10px;
+  opacity: 0; transform: translateX(40px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+  pointer-events: none;
+}
+.slide.active {
+  opacity: 1; transform: translateX(0);
+  pointer-events: auto;
+}
+.slide.exit-left {
+  opacity: 0; transform: translateX(-40px);
+}
+
+/* ── Slide Content ── */
+.slide-title {
+  font-family: var(--font-title);
+  text-shadow: 0 1px 2px rgba(184,115,51,0.15);
+  letter-spacing: 0.03em;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  color: var(--color-text);
+  margin-bottom: 8px; line-height: 1.35;
+}
+.slide-subtitle {
+  font-size: clamp(0.95rem, 2.5vw, 1.15rem);
+  color: var(--color-text-muted);
+  margin-bottom: 20px; line-height: 1.6;
+  max-width: 500px;
+}
+.slide-decor {
+  font-family: var(--font-decor);
+  font-size: 1.3rem; color: var(--color-accent);
+  margin-bottom: 10px;
+}
+
+/* ──朵朵 Cat ── */
+.duoduo {
+  position: relative; width: 80px; height: 80px; margin: 0 auto 10px;
+  flex-shrink: 0;
+}
+.duoduo-face {
+  width: 70px; height: 60px; background: #f5ebe0;
+  border-radius: 50% 50% 45% 45%; position: absolute;
+  left: 5px; top: 10px;
+  box-shadow: inset 0 -5px 10px rgba(0,0,0,0.04);
+}
+.duoduo-ear-l, .duoduo-ear-r {
+  width: 22px; height: 26px; background: #f0dcc8;
+  border-radius: 50% 50% 20% 20%; position: absolute; top: 0;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+.duoduo-ear-l { left: 10px; transform: rotate(-15deg); }
+.duoduo-ear-r { right: 10px; transform: rotate(15deg); }
+.duoduo-ear-inner-l, .duoduo-ear-inner-r {
+  width: 13px; height: 16px; background: #e8c8c0;
+  border-radius: 50% 50% 30% 30%; position: absolute; top: 5px;
+}
+.duoduo-ear-inner-l { left: 4px; }
+.duoduo-ear-inner-r { right: 4px; }
+/* Lynx pattern — tabby markings */
+.duoduo-tabby {
+  width: 60px; height: 30px; background:
+    radial-gradient(ellipse at 30% 40%, #d4b896 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 40%, #d4b896 0%, transparent 50%);
+  border-radius: 50%; position: absolute; top: 22px; left: 5px; opacity: 0.5;
+}
+.duoduo-eyes-l, .duoduo-eyes-r {
+  width: 12px; height: 14px; background: #4a90c2;
+  border-radius: 50%; position: absolute; top: 28px;
+  box-shadow: inset 0 2px 3px rgba(0,0,0,0.15);
+}
+.duoduo-eyes-l { left: 16px; }
+.duoduo-eyes-r { right: 16px; }
+.duoduo-nose {
+  width: 8px; height: 6px; background: #e8a0a0;
+  border-radius: 50%; position: absolute; top: 38px; left: 31px;
+}
+.duoduo-mouth {
+  width: 20px; height: 8px; border-bottom: 2px solid #c09585;
+  border-radius: 0 0 50% 50%; position: absolute; top: 40px; left: 25px;
+}
+/* White gloves */
+.duoduo-paw-l, .duoduo-paw-r {
+  width: 16px; height: 14px; background: #fff;
+  border-radius: 50%; position: absolute; bottom: 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+}
+.duoduo-paw-l { left: 8px; }
+.duoduo-paw-r { right: 8px; }
+/* Mage robe */
+.duoduo-robe {
+  width: 80px; height: 22px; background: linear-gradient(180deg, #3a5070 0%, #2c4060 100%);
+  border-radius: 0 0 30% 30%; position: absolute; bottom: -4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.duoduo-wand {
+  width: 3px; height: 24px; background: #8b6914;
+  border-radius: 2px; position: absolute; right: 2px; top: 20px;
+  transform: rotate(25deg);
+}
+.duoduo-wand-tip {
+  width: 6px; height: 6px; background: var(--color-magic);
+  border-radius: 50%; position: absolute; top: -4px; left: -2px;
+  box-shadow: 0 0 8px rgba(244,197,66,0.7);
+}
+
+/*朵朵 expressions */
+.duoduo.happy .duoduo-mouth { border-bottom-width: 2.5px; width: 22px; left: 24px; }
+.duoduo.excited .duoduo-eyes-l, .duoduo.excited .duoduo-eyes-r { transform: scale(1.3); }
+.duoduo.thinking .duoduo-eyes-l { transform: translateX(-3px); }
+.duoduo.thinking .duoduo-eyes-r { transform: translateX(3px); }
+.duoduo.sleepy .duoduo-eyes-l, .duoduo.sleepy .duoduo-eyes-r { height: 4px; border-radius: 2px; top: 34px; }
+
+/* ── Cards ── */
+.card-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 12px; width: 100%; max-width: 520px;
+}
+.card-grid.col-3 { grid-template-columns: repeat(3, 1fr); }
+.card-grid.col-1 { grid-template-columns: 1fr; max-width: 400px; }
+
+.card {
+  background: var(--card-bg); border: 2px solid rgba(192,133,82,0.1);
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  border-radius: var(--radius); padding: 18px 16px; cursor: pointer;
+  text-align: center; transition: all 0.25s ease;
+  box-shadow:
+    0 2px 8px var(--shadow-warm),
+    0 0 0 0 rgba(244,197,66,0),
+    inset 0 1px 0 rgba(255,255,255,0.5);
+  position: relative; user-select: none;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 6px 20px var(--shadow-md),
+    0 0 0 0 rgba(244,197,66,0),
+    inset 0 1px 0 rgba(255,255,255,0.5);
+}
+.card.selected {
+  border-color: var(--color-primary);
+  transform: translateY(-4px);
+  box-shadow:
+    0 6px 24px var(--shadow-lg),
+    0 0 20px rgba(244,197,66,0.25),
+    inset 0 1px 0 rgba(255,255,255,0.5);
+  background: linear-gradient(135deg, #fffef5 0%, #fef9ed 100%);
+}
+.card-icon { font-size: 2rem; margin-bottom: 6px; }
+.card-label { font-size: 0.95rem; font-weight: 700; color: var(--color-text); margin-bottom: 2px; }
+.card-desc { font-size: 0.78rem; color: var(--color-text-muted); line-height: 1.4; }
+
+/* Color swatch card */
+.color-swatch {
+  width: 100%; height: 50px; border-radius: var(--radius-sm);
+  margin-bottom: 8px; border: 2px solid rgba(0,0,0,0.06);
+}
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 12px 28px; border-radius: var(--radius-lg);
+  font-family: var(--font-body); font-size: 1rem; font-weight: 700;
+  border: none; cursor: pointer; transition: all 0.2s ease;
+  color: #fff; background: var(--color-primary);
+  box-shadow: 0 3px 12px rgba(192,133,82,0.3);
+}
+.btn:hover { background: var(--color-accent); transform: translateY(-1px); box-shadow: 0 5px 18px rgba(232,121,62,0.35); }
+.btn:active { transform: translateY(1px); box-shadow: 0 2px 6px rgba(192,133,82,0.25); }
+.btn-secondary {
+  background: transparent; color: var(--color-primary);
+  border: 2px solid var(--color-primary); box-shadow: none;
+}
+.btn-secondary:hover { background: rgba(192,133,82,0.08); box-shadow: none; }
+.btn-small { padding: 8px 18px; font-size: 0.85rem; }
+
+/* ── Text Input ── */
+.text-input {
+  width: 100%; max-width: 360px; padding: 12px 18px;
+  border-radius: var(--radius-lg); border: 2px solid #e0d5c5;
+  font-family: var(--font-body); font-size: 1rem;
+  background: var(--card-bg); color: var(--color-text);
+  transition: border-color 0.2s; outline: none;
+}
+.text-input:focus { border-color: var(--color-primary); box-shadow: 0 0 0 3px rgba(192,133,82,0.1); }
+
+/* ── Navigation ── */
+.nav-row {
+  display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* ── Magic Phase ── */
+.magic-stage {
+  width: 100%; max-width: 600px; text-align: center;
+}
+.incantation-box {
+  background: linear-gradient(135deg, #2c2040 0%, #1a1028 100%);
+  border-radius: var(--radius); padding: 24px;
+  color: #f4c542; font-family: var(--font-body); font-size: 1rem;
+  line-height: 1.8; min-height: 80px; margin: 12px 0;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.3), 0 0 40px rgba(244,197,66,0.1);
+  text-align: left; position: relative; overflow: hidden;
+}
+.incantation-box::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(244,197,66,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+.code-preview-box {
+  background: #1e1e2e; border-radius: var(--radius);
+  padding: 16px; margin: 12px 0; text-align: left;
+  font-family: 'SF Mono', 'Fira Code', monospace; font-size: 0.75rem;
+  color: #a6e3a1; line-height: 1.6; max-height: 200px; overflow-y: auto;
+  white-space: pre-wrap; word-break: break-all;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.2);
+}
+.iframe-wrapper {
+  width: 100%; border-radius: var(--radius); overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15); margin: 12px 0;
+  border: 3px solid var(--color-primary); background: #fff;
+}
+.iframe-wrapper iframe {
+  width: 100%; height: 420px; border: none; display: block;
+}
+@media (max-width: 520px) {
+  .iframe-wrapper iframe { height: 340px; }
+}
+
+/* ── Source Code Accordion ── */
+.source-accordion {
+  width: 100%; max-width: 600px; margin-top: 8px;
+}
+.source-toggle {
+  font-family: var(--font-body); font-size: 0.85rem;
+  color: var(--color-accent); cursor: pointer; background: none; border: none;
+  text-decoration: underline; text-underline-offset: 2px;
+}
+.source-content {
+  display: none; margin-top: 8px;
+  background: #1e1e2e; border-radius: var(--radius);
+  padding: 12px; text-align: left;
+  font-family: 'SF Mono', 'Fira Code', monospace; font-size: 0.7rem;
+  color: #cdd6f4; line-height: 1.5; max-height: 260px; overflow-y: auto;
+  white-space: pre-wrap; word-break: break-all;
+}
+.source-content.open { display: block; }
+
+/* ── Particles ── */
+.particle {
+  position: fixed; pointer-events: none; z-index: 2;
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--color-magic);
+  animation: particleUp 0.8s ease-out forwards;
+}
+@keyframes particleUp {
+  0% { opacity: 1; transform: translate(0, 0) scale(1); }
+  100% { opacity: 0; transform: translate(var(--px), var(--py)) scale(0); }
+}
+
+/* ── Step indicator ── */
+.step-badge {
+  display: inline-block; background: var(--color-accent); color: #fff;
+  padding: 4px 12px; border-radius: 12px; font-size: 0.78rem;
+  font-weight: 700; margin-bottom: 6px;
+}
+
+/* ── Tool cards (office) ── */
+.module-check {
+  display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+  max-width: 520px;
+}
+.module-tag {
+  padding: 10px 18px; border-radius: var(--radius-lg);
+  background: var(--card-bg); border: 2px solid #e0d5c5;
+  font-size: 0.85rem; cursor: pointer; transition: all 0.2s;
+  font-family: var(--font-body); color: var(--color-text-muted);
+  user-select: none; position: relative;
+}
+.module-tag::before {
+  content: '○'; margin-right: 4px; font-size: 0.8rem;
+  transition: all 0.2s;
+}
+.module-tag:hover { border-color: var(--color-primary); background: rgba(192,133,82,0.05); transform: translateY(-1px); }
+.module-tag.checked {
+  border-color: var(--color-primary); background: rgba(192,133,82,0.12);
+  box-shadow: 0 0 12px rgba(244,197,66,0.2);
+  color: var(--color-text); font-weight: 600;
+}
+.module-tag.checked::before {
+  content: '●'; color: var(--color-accent);
+}
+
+/* ── Responsive ── */
+@media (max-width: 520px) {
+  .card-grid { grid-template-columns: 1fr; max-width: 320px; }
+  .card-grid.col-3 { grid-template-columns: repeat(2, 1fr); }
+  .app-container { padding: 0 12px; }
+  .slide { padding: 14px 6px; }
+  .slide-title { font-size: 1.4rem; }
+  .incantation-box { font-size: 0.85rem; padding: 16px; }
+  .iframe-wrapper iframe { height: 280px; }
+  .duoduo { transform: scale(0.8); }
+}
+
+/* ── Misc ── */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+.mt-sm { margin-top: 8px; }
+.mt-md { margin-top: 16px; }
+.text-left { text-align: left; }
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="candle-glow"></div>
+<div class="floating-stars" id="floatingStars"></div>
+<div class="fireplace-warmth"></div>
+
+<div class="app-container" id="app">
+  <!-- Progress Candles -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Slide Container -->
+  <div class="slide-container" id="slideContainer"></div>
+
+  <!-- Navigation -->
+  <div class="nav-row" id="navRow" style="padding-bottom:16px;flex-shrink:0;"></div>
+</div>
+
+<script>
+// ========================================
+// STATE MANAGEMENT
+// ========================================
+const state = {
+  currentSlide: 0,
+  projectType: null,  // 'homepage' | 'todo' | 'rps' | 'office'
+  answers: {},
+  generatedCode: '',
+  magicDone: false,
+  direction: 1,  // 1=forward, -1=backward
+};
+
+const PHASES = {
+  INTRO: 0,
+  CHOOSE: 1,
+  QUESTIONS: 2,
+  MAGIC: 3,
+  TRUTH: 4,
+  OUTRO: 5,
+};
+
+// Computed slide list
+function getEffectiveSlides() {
+  const slides = [];
+
+  // Phase 0: Intro (always 3 slides)
+  slides.push({ phase: PHASES.INTRO, type: 'intro', id: 'intro-1' });
+  slides.push({ phase: PHASES.INTRO, type: 'intro', id: 'intro-2' });
+  slides.push({ phase: PHASES.INTRO, type: 'intro', id: 'intro-3' });
+
+  // Phase 1: Choose project
+  slides.push({ phase: PHASES.CHOOSE, type: 'choice', key: 'projectType' });
+
+  // Phase 2: Questions (dynamic)
+  if (state.projectType) {
+    const qs = getQuestions(state.projectType);
+    qs.forEach((q, i) => {
+      slides.push({ phase: PHASES.QUESTIONS, type: 'question', key: q.key, data: q, index: i });
+    });
+  }
+
+  // Phase 3: Magic
+  if (state.projectType && Object.keys(state.answers).length >= getQuestions(state.projectType).length) {
+    slides.push({ phase: PHASES.MAGIC, type: 'magic', id: 'incantation' });
+    slides.push({ phase: PHASES.MAGIC, type: 'magic', id: 'codegen' });
+    slides.push({ phase: PHASES.MAGIC, type: 'magic', id: 'preview' });
+  }
+
+  // Phase 4: Truth
+  slides.push({ phase: PHASES.TRUTH, type: 'intro', id: 'truth-1' });
+  slides.push({ phase: PHASES.TRUTH, type: 'intro', id: 'truth-2' });
+
+  // Phase 5: Outro
+  slides.push({ phase: PHASES.OUTRO, type: 'outro', id: 'outro' });
+
+  return slides;
+}
+
+// ========================================
+// QUESTION DEFINITIONS
+// ========================================
+function getQuestions(projectType) {
+  if (projectType === 'homepage') return [
+    { key: 'name',       type: 'text',   label: '你的名字是什么？', desc: '输入你的名字或昵称，它会出现在主页最显眼的位置', placeholder: '比如：张小喵', icon: '✏️' },
+    { key: 'color',      type: 'color',  label: '选一张主页的魔法配色', desc: '决定整个页面的氛围', icon: '🎨', options: [
+      { id: 'sakura', label: '樱花粉',  colors: ['#ffb3ba','#fff0f0','#c97d8b'], desc: '温柔甜美' },
+      { id: 'forest', label: '森林绿',  colors: ['#7ec8a8','#f0faf5','#5a9e7e'], desc: '清新自然' },
+      { id: 'ocean',  label: '海洋蓝',  colors: ['#6db3ce','#eef7fb','#4a8fa8'], desc: '沉静专业' },
+      { id: 'sunset', label: '日暮橙',  colors: ['#e8a87c','#fef6f0','#c08060'], desc: '温暖活力' },
+    ]},
+    { key: 'sections',   type: 'multi',  label: '主页上想展示什么？', desc: '多选，选你想要的版块', icon: '📋', options: [
+      { id: 'about',    label: '自我介绍', emoji: '🙋' },
+      { id: 'skills',   label: '技能标签', emoji: '🏷️' },
+      { id: 'projects', label: '项目作品', emoji: '📁' },
+      { id: 'contact',  label: '联系方式', emoji: '📬' },
+      { id: 'motto',    label: '座右铭',   emoji: '💬' },
+    ]},
+    { key: 'style',      type: 'single', label: '喜欢什么风格？', desc: '决定整体排版和气质', icon: '✨', options: [
+      { id: 'minimal',  label: '极简留白', emoji: '⬜', desc: '大量留白，突出内容' },
+      { id: 'playful',  label: '活泼可爱', emoji: '🌟', desc: '圆角彩点，轻松有趣' },
+      { id: 'business', label: '专业商务', emoji: '💼', desc: '规整严谨，适合职场' },
+      { id: 'vintage',  label: '文艺复古', emoji: '📜', desc: '衬线字体，暖调纸感' },
+    ]},
+    { key: 'slogan',     type: 'text', optional: true, label: '来一句你的 Slogan？', desc: '可以留空，默认识别生成一句', placeholder: '比如：努力打工的第三天', icon: '💬' },
+    { key: 'social',     type: 'multi',  label: '想加哪些社交链接？', desc: '选你常用的，不选就跳过', icon: '🔗', options: [
+      { id: 'github',  label: 'GitHub',  emoji: '🐙' },
+      { id: 'wechat',  label: '微信',    emoji: '💬' },
+      { id: 'weibo',   label: '微博',    emoji: '📢' },
+      { id: 'email',   label: '邮箱',    emoji: '📧' },
+    ]},
+    { key: 'avatar',     type: 'single', label: '头像怎么展示？', desc: '选一种展示方式', icon: '🖼️', options: [
+      { id: 'letter',   label: '字母头像', emoji: '🔤', desc: '用名字首字' },
+      { id: 'emoji',    label: 'Emoji',    emoji: '😺', desc: '选个喜欢的表情' },
+      { id: 'gradient', label: '渐变色',   emoji: '🌈', desc: '好看的渐变色块' },
+    ]},
+  ];
+
+  if (projectType === 'todo') return [
+    { key: 'listName',   type: 'text',   label: '给你的清单起个名字吧！', desc: '一个好名字让干活都有动力', placeholder: '比如：今日必做喵', icon: '📝' },
+    { key: 'color',      type: 'color',  label: '挑一个主题色', desc: '清单的主色调', icon: '🎨', options: [
+      { id: 'mint',   label: '薄荷绿',  colors: ['#7ec8a8','#f5faf7','#5a9e7e'], desc: '清爽解压' },
+      { id: 'lavender',label: '薰衣紫',  colors: ['#b8a9d4','#f7f5fb','#8b7ab8'], desc: '温柔专注' },
+      { id: 'coral',  label: '珊瑚橘',  colors: ['#f0a090','#fef8f6','#d08070'], desc: '活力满满' },
+      { id: 'slate',  label: '岩灰蓝',  colors: ['#8ea4b8','#f4f6f9','#6a8094'], desc: '沉稳极简' },
+    ]},
+    { key: 'features',   type: 'multi',  label: '想有哪些超能力？', desc: '多选，给你的清单加点魔法', icon: '🪄', options: [
+      { id: 'storage',   label: '本地保存',   emoji: '💾', desc: '关了再开还在' },
+      { id: 'deadline',  label: '截止日期',   emoji: '📅', desc: '给事项加 ddl' },
+      { id: 'category',  label: '分类标签',   emoji: '🏷️', desc: '工作/生活/学习' },
+      { id: 'priority',  label: '优先级标记', emoji: '⭐', desc: '重要的事先做' },
+    ]},
+    { key: 'bgStyle',    type: 'single', label: '清单背景风格？', desc: '每天打开的心情', icon: '🖼️', options: [
+      { id: 'solid',    label: '纯色干净', emoji: '⬜' },
+      { id: 'gradient', label: '柔和渐变', emoji: '🌅' },
+      { id: 'grid',     label: '格子纹理', emoji: '📓' },
+      { id: 'cork',     label: '软木板风', emoji: '📌' },
+    ]},
+    { key: 'completeFx', type: 'single', label: '完成事项时？', desc: '打勾那一刻的样子', icon: '✅', options: [
+      { id: 'strikethrough', label: '划线变灰', emoji: '✂️' },
+      { id: 'fade',          label: '淡出消失', emoji: '💨' },
+      { id: 'star',          label: '弹出星星', emoji: '⭐' },
+      { id: 'meow',          label: '喵叫庆祝', emoji: '🐱' },
+    ]},
+    { key: 'easterEgg',  type: 'single', label: '加一个小彩蛋？', desc: '给你的清单加一点惊喜', icon: '🥚', options: [
+      { id: 'quote',    label: '每日励志语', emoji: '💪' },
+      { id: 'pomodoro', label: '小番茄钟',   emoji: '🍅' },
+      { id: 'streak',   label: '完成计数',   emoji: '🔥' },
+      { id: 'duoduo',   label: '朵朵加油',   emoji: '🐱' },
+    ]},
+    { key: 'sampleItems',type: 'single', label: '默认添加几条示例？', desc: '帮你快速看到效果', icon: '📋', options: [
+      { id: '3',  label: '3 条', emoji: '3️⃣' },
+      { id: '5',  label: '5 条', emoji: '5️⃣' },
+      { id: '0',  label: '空清单', emoji: '🆕', desc: '我自己加' },
+    ]},
+  ];
+
+  if (projectType === 'rps') return [
+    { key: 'theme',      type: 'single', label: '选一个对决主题', desc: '石头剪刀布也能玩出花样', icon: '🎭', options: [
+      { id: 'classic', label: '经典版',   emoji: '✊✋✌️', desc: '石头 剪刀 布' },
+      { id: 'magic',   label: '魔法版',   emoji: '🔥💧🌿', desc: '火 水 风' },
+      { id: 'cat',     label: '猫版',     emoji: '🐾🐟🧶', desc: '喵爪 鱼骨 毛线球' },
+    ]},
+    { key: 'mode',       type: 'single', label: '对战模式？', desc: '怎么玩你来定', icon: '⚔️', options: [
+      { id: 'bo3',       label: '三局两胜', emoji: '🏆', desc: '经典赛制' },
+      { id: 'endless',   label: '无限对战', emoji: '🔄', desc: '一直玩到不想玩' },
+      { id: 'timed',     label: '限时挑战', emoji: '⏱️', desc: '30秒看你能赢几局' },
+    ]},
+    { key: 'animStyle',  type: 'single', label: '对决动画风格？', desc: '出拳那一刻的视觉效果', icon: '💥', options: [
+      { id: 'bounce',  label: '弹跳碰撞', emoji: '🦘', desc: 'Q弹有趣' },
+      { id: 'magicfx', label: '魔法光效', emoji: '✨', desc: '炫酷粒子' },
+      { id: 'paw',     label: '猫爪拍击', emoji: '🐾', desc: '朵朵同款' },
+    ]},
+    { key: 'winFx',      type: 'single', label: '赢了怎么庆祝？', desc: '胜利时刻的仪式感', icon: '🎉', options: [
+      { id: 'confetti', label: '撒花 🎊',   emoji: '🎊' },
+      { id: 'dance',    label: '朵朵跳舞 💃', emoji: '💃' },
+      { id: 'ding',     label: '积分+1音效', emoji: '🔔' },
+      { id: 'meow',     label: '喵叫庆祝 🐱', emoji: '😻' },
+    ]},
+    { key: 'aiPersona',  type: 'single', label: '对手 AI 的性格？', desc: '朵朵的对手是什么脾气', icon: '🤖', options: [
+      { id: 'random', label: '随机出拳', emoji: '🎲', desc: '完全随机' },
+      { id: 'rocky',  label: '石头爱好者', emoji: '🪨', desc: '老爱出石头' },
+      { id: 'smart',  label: '记仇模式', emoji: '🧠', desc: '会学习你的套路' },
+    ]},
+    { key: 'leaderboard',type: 'single', label: '要不要记分牌？', desc: '看看自己的战绩', icon: '📊', options: [
+      { id: 'yes',   label: '本地最高分', emoji: '👑' },
+      { id: 'streak',label: '连胜纪录',   emoji: '🔥' },
+      { id: 'no',    label: '不记分',     emoji: '✌️' },
+    ]},
+  ];
+
+  if (projectType === 'office') return [
+    { key: 'toolType',   type: 'single', label: '选一个工具类型', desc: '不同场景，不同魔法', icon: '🔧', options: [
+      { id: 'hr',       label: 'HR 工作台',     emoji: '📋', desc: '面试排期·入职清单·员工关怀' },
+      { id: 'selection',label: '选品决策板',    emoji: '🛒', desc: '商品评分·竞品对比·成本计算' },
+      { id: 'supplier', label: '供应商管理表',  emoji: '🤝', desc: '多维对比·合同提醒·通讯录' },
+    ]},
+    { key: 'userName',   type: 'text',   label: '你的名字？', desc: '会显示在工具顶部', placeholder: '比如：李经理', icon: '✏️' },
+    { key: 'role',       type: 'single', label: '你的角色是？', desc: '帮你定制更贴切的模块', icon: '👔', options: [
+      { id: 'hr',       label: 'HR',     emoji: '👩‍💼' },
+      { id: 'ops',      label: '运营',   emoji: '⚙️' },
+      { id: 'supply',   label: '供应链', emoji: '🚚' },
+      { id: 'purchase', label: '采购',   emoji: '📦' },
+      { id: 'manager',  label: '管理',   emoji: '👨‍💼' },
+      { id: 'other',    label: '其他',   emoji: '💼' },
+    ]},
+    { key: 'uiStyle',    type: 'single', label: '喜欢什么界面风格？', desc: '每天盯着看的界面，选舒服的', icon: '🎨', options: [
+      { id: 'light',  label: '清爽白', emoji: '☁️', desc: '干干净净' },
+      { id: 'blue',   label: '专业蓝', emoji: '📘', desc: '沉稳可靠' },
+      { id: 'dark',   label: '护眼暗', emoji: '🌙', desc: '长时间不累' },
+      { id: 'warm',   label: '暖米色', emoji: '🕯️', desc: '像本纸质手帐' },
+    ]},
+    { key: 'modules',    type: 'multi',  label: '选你需要的功能模块', desc: '多选，最多 5 个', icon: '🧩', dynamicOptions: true },
+    { key: 'storage',    type: 'single', label: '数据要本地保存吗？', desc: '下次打开浏览器还在', icon: '💾', options: [
+      { id: 'yes', label: '要保存', emoji: '✅' },
+      { id: 'no',  label: '不用',   emoji: '❌' },
+    ]},
+    { key: 'export',     type: 'single', label: '需要导出功能吗？', desc: '方便分享或打印', icon: '📤', options: [
+      { id: 'print',  label: '支持打印',   emoji: '🖨️' },
+      { id: 'image',  label: '导出图片',   emoji: '📸' },
+      { id: 'none',   label: '不需要',     emoji: '✌️' },
+    ]},
+    { key: 'motto',      type: 'text', optional: true, label: '写一句你的工作格言', desc: '显示在工具顶部，每天激励自己', placeholder: '比如：今天的努力是明天的底气', icon: '💬' },
+  ];
+
+  return [];
+}
+
+function getModuleOptions(toolType) {
+  if (toolType === 'hr') return [
+    { id: 'interview',  label: '面试排期看板',  emoji: '📅' },
+    { id: 'onboarding', label: '新员工入职清单', emoji: '✅' },
+    { id: 'birthday',   label: '员工生日关怀',  emoji: '🎂' },
+    { id: 'attendance', label: '考勤异常标记',  emoji: '⚠️' },
+    { id: 'training',   label: '培训日程表',    emoji: '📚' },
+    { id: 'feedback',   label: '员工心声留言板', emoji: '💝' },
+  ];
+  if (toolType === 'selection') return [
+    { id: 'scoring',    label: '商品多维评分卡', emoji: '⭐' },
+    { id: 'competitor', label: '竞品对比矩阵',   emoji: '📊' },
+    { id: 'trend',      label: '趋势标签热度',   emoji: '🔥' },
+    { id: 'cost',       label: '成本利润计算器', emoji: '💰' },
+    { id: 'log',        label: '选品记录日志',   emoji: '📝' },
+    { id: 'inventory',  label: '库存周转看板',   emoji: '📦' },
+  ];
+  if (toolType === 'supplier') return [
+    { id: 'matrix',     label: '多维度评分矩阵', emoji: '📊' },
+    { id: 'contract',   label: '合同到期提醒',   emoji: '⏰' },
+    { id: 'contacts',   label: '供应商通讯录',   emoji: '📇' },
+    { id: 'history',    label: '历史报价追踪',   emoji: '📈' },
+    { id: 'docs',       label: '资质文件清单',   emoji: '📋' },
+    { id: 'review',     label: '合作评价记录',   emoji: '⭐' },
+  ];
+  return [];
+}
+
+// ========================================
+// DOM REFS
+// ========================================
+const app = document.getElementById('app');
+const slideContainer = document.getElementById('slideContainer');
+const progressBar = document.getElementById('progressBar');
+const navRow = document.getElementById('navRow');
+
+// ========================================
+// RENDER ENGINE
+// ========================================
+let activeSlideEl = null;
+let magicTimers = [];
+
+function clearMagicTimers() {
+  magicTimers.forEach(t => clearTimeout(t));
+  magicTimers = [];
+}
+
+function renderSlide(slide, idx, total) {
+  clearMagicTimers();
+  slideContainer.innerHTML = '';
+
+  const el = document.createElement('div');
+  el.className = 'slide active';
+
+  if (slide.phase === PHASES.INTRO || slide.phase === PHASES.TRUTH) {
+    renderIntroSlide(el, slide);
+  } else if (slide.type === 'choice') {
+    renderChoiceSlide(el);
+  } else if (slide.type === 'question') {
+    renderQuestionSlide(el, slide);
+  } else if (slide.type === 'magic') {
+    renderMagicSlide(el, slide);
+  } else if (slide.type === 'outro') {
+    renderOutroSlide(el);
+  }
+
+  slideContainer.appendChild(el);
+  activeSlideEl = el;
+
+  // Nav
+  renderNav(idx, total);
+  // Progress
+  renderProgress(idx, total);
+}
+
+// ── Intro Slides ──
+function renderIntroSlide(el, slide) {
+  if (slide.id === 'intro-1') {
+    el.innerHTML = `
+      <div class="duoduo happy" style="margin-bottom:12px;">
+        <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+        <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+        <div class="duoduo-face"></div>
+        <div class="duoduo-tabby"></div>
+        <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+        <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+        <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+        <div class="duoduo-robe"></div>
+        <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+      </div>
+      <div class="slide-title">谁还不会喵代码？</div>
+      <div class="slide-decor">~ 不会写代码？喵一声就行 ~</div>
+      <div class="slide-subtitle">和朵朵一起，用魔法做出你人生中<br>第一个属于自己的应用 ✨</div>
+    `;
+  } else if (slide.id === 'intro-2') {
+    el.innerHTML = `
+      <div class="duoduo happy">
+        <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+        <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+        <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+        <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+        <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+        <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+        <div class="duoduo-robe"></div>
+        <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+      </div>
+      <div class="step-badge">什么是 Vibe Coding？</div>
+      <div class="slide-subtitle" style="font-size:1.05rem;text-align:left;max-width:460px;">
+        🍰 想吃蛋糕 → 告诉厨师 → 厨师帮你做<br><br>
+        💻 想要一个应用 → 告诉 AI → AI 帮你写代码<br><br>
+        <strong>这就是 Vibe Coding</strong>：<br>
+        用<em>说话的方式</em>，让 AI 帮你把想法变成代码。<br>
+        你不用会写代码，你只需要<em>知道自己想要什么</em>。
+      </div>
+    `;
+  } else if (slide.id === 'intro-3') {
+    el.innerHTML = `
+      <div class="duoduo excited">
+        <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+        <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+        <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+        <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+        <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+        <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+        <div class="duoduo-robe"></div>
+        <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+      </div>
+      <div class="step-badge">今天的喵法之旅</div>
+      <div class="slide-subtitle" style="font-size:1.05rem;">
+        🎯 <strong>选造物</strong> — 你想做个什么？<br>
+        💬 <strong>答问题</strong> — 这就是你的"喵咒"<br>
+        ✨ <strong>变出来</strong> — 见证代码在你眼前诞生！
+      </div>
+    `;
+  } else if (slide.id === 'truth-1') {
+    el.innerHTML = `
+      <div class="duoduo">
+        <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+        <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+        <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+        <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+        <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+        <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+        <div class="duoduo-robe"></div>
+        <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+      </div>
+      <div class="step-badge">魔法是怎么发生的？</div>
+      <div class="slide-subtitle" style="font-size:1.05rem;text-align:left;max-width:460px;">
+        ① <strong>你描述了你想要的</strong> → 这就是写 Prompt（喵咒）<br>
+        ② <strong>AI 理解了你的意图</strong> → AI 推理你的需求<br>
+        ③ <strong>AI 生成了代码</strong> → 一行一行写出来<br>
+        ④ <strong>你看到了结果</strong> → 预览，调整，再生成<br><br>
+        这就是 <strong>Vibe Coding 的完整流程</strong>！<br>
+        你刚刚已经完整经历了一遍 🎉
+      </div>
+    `;
+  } else if (slide.id === 'truth-2') {
+    el.innerHTML = `
+      <div class="duoduo excited">
+        <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+        <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+        <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+        <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+        <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+        <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+        <div class="duoduo-robe"></div>
+        <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+      </div>
+      <div class="step-badge">真正的魔法在外面</div>
+      <div class="slide-subtitle" style="font-size:1.05rem;">
+        朵朵的魔法工坊只是让你<em>体验一下</em> ✨<br><br>
+        外面真正的 AI 工具强大得多：<br>
+        🧙‍♂️ <strong>Claude Code</strong> · <strong>Cursor</strong> · <strong>GitHub Copilot</strong><br><br>
+        你可以做出更复杂、更强大的东西。<br>
+        今天只是一个开始——<br>
+        <strong>你已经是个喵法使了！</strong> 🐱✨
+      </div>
+    `;
+  }
+}
+
+// ── Project Choice Slide ──
+function renderChoiceSlide(el) {
+  const projects = [
+    { id: 'homepage', icon: '🏠', label: '个人主页', desc: '你的互联网名片，告诉世界你是谁' },
+    { id: 'todo', icon: '✅', label: '待办清单', desc: '把乱糟糟的事变成整齐的魔法清单' },
+    { id: 'rps', icon: '✊', label: '喵拳对决', desc: '和电脑来石头剪刀布，朵朵当裁判' },
+    { id: 'office', icon: '💼', label: '办公喵工具', desc: 'HR/运营/供应链的效率小帮手' },
+  ];
+
+  el.innerHTML = `
+    <div class="duoduo happy" style="margin-bottom:6px;">
+      <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+      <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+      <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+      <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+      <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+      <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+      <div class="duoduo-robe"></div>
+      <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+    </div>
+    <div class="step-badge">第 1 步：选一个魔法造物</div>
+    <div class="slide-subtitle">你想做什么？朵朵帮你变出来 ✨</div>
+    <div class="card-grid" id="projectCards"></div>
+  `;
+
+  const grid = el.querySelector('#projectCards');
+  projects.forEach(p => {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.innerHTML = `<div class="card-icon">${p.icon}</div><div class="card-label">${p.label}</div><div class="card-desc">${p.desc}</div>`;
+    card.addEventListener('click', () => {
+      state.projectType = p.id;
+      state.answers = {};
+      navigateTo(1);
+    });
+    grid.appendChild(card);
+  });
+}
+
+// ── Question Slide ──
+function renderQuestionSlide(el, slide) {
+  const q = slide.data;
+  const qNum = slide.index + 1;
+  const totalQ = getQuestions(state.projectType).length;
+
+  let inputHTML = '';
+  if (q.type === 'text') {
+    inputHTML = `<input class="text-input" id="textInput" type="text" placeholder="${q.placeholder || ''}" value="${state.answers[q.key] || ''}" autocomplete="off">`;
+  } else if (q.type === 'color') {
+    inputHTML = `<div class="card-grid" id="optionGrid"></div>`;
+  } else if (q.type === 'single') {
+    inputHTML = `<div class="card-grid" id="optionGrid"></div>`;
+  } else if (q.type === 'multi') {
+    const opts = q.dynamicOptions ? getModuleOptions(state.answers.toolType) : q.options;
+    inputHTML = `<div class="module-check" id="multiCheck"></div>`;
+  }
+
+  el.innerHTML = `
+    <div class="duoduo thinking" style="margin-bottom:4px;">
+      <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+      <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+      <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+      <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+      <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+      <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+      <div class="duoduo-robe"></div>
+      <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
+    <div class="step-badge" style="font-size:0.82rem;padding:6px 14px;">第 ${qNum + 1}/${totalQ + 1} 题</div>
+    <div style="flex:1;height:3px;background:#e0d5c5;border-radius:2px;overflow:hidden;">
+      <div style="height:100%;width:${Math.round((qNum + 1) / (totalQ + 1) * 100)}%;background:var(--color-accent);border-radius:2px;transition:width 0.4s;"></div>
+    </div>
+  </div>
+    <div class="slide-title" style="font-size:1.15rem;margin-bottom:4px;">${q.icon || ''} ${q.label}</div>
+    ${q.desc ? `<div class="slide-subtitle" style="margin-bottom:10px;">${q.desc}</div>` : ''}
+    ${inputHTML}
+  `;
+
+  // Bind inputs
+  if (q.type === 'text') {
+    const inp = el.querySelector('#textInput');
+    if (inp) {
+      inp.focus();
+      inp.addEventListener('input', () => {
+        state.answers[q.key] = inp.value;
+      });
+      inp.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const optional = q.optional;
+          if (!optional && !inp.value.trim()) return;
+          navigateTo(1);
+        }
+      });
+      // Init value
+      if (!state.answers[q.key] && q.key === 'name') state.answers[q.key] = '';
+      if (!state.answers[q.key] && q.key === 'listName') state.answers[q.key] = '';
+      if (!state.answers[q.key] && q.key === 'userName') state.answers[q.key] = '';
+      if (!state.answers[q.key] && q.key === 'motto') state.answers[q.key] = '';
+      if (!state.answers[q.key] && q.key === 'slogan') state.answers[q.key] = '';
+    }
+  }
+
+  if (q.type === 'color') {
+    const grid = el.querySelector('#optionGrid');
+    q.options.forEach(opt => {
+      const card = document.createElement('div');
+      card.className = 'card' + (state.answers[q.key] === opt.id ? ' selected' : '');
+      const grad = opt.colors ? `linear-gradient(135deg, ${opt.colors[0]}, ${opt.colors[1]})` : '#eee';
+      card.innerHTML = `<div class="color-swatch" style="background:${grad}"></div><div class="card-label">${opt.label}</div><div class="card-desc">${opt.desc || ''}</div>`;
+      card.addEventListener('click', () => {
+        state.answers[q.key] = opt.id;
+        grid.querySelectorAll('.card').forEach(c => c.classList.remove('selected'));
+        card.classList.add('selected');
+        spawnParticles(card);
+      });
+      grid.appendChild(card);
+    });
+  }
+
+  if (q.type === 'single') {
+    const grid = el.querySelector('#optionGrid');
+    const opts = q.options;
+    opts.forEach(opt => {
+      const card = document.createElement('div');
+      card.className = 'card' + (state.answers[q.key] === opt.id ? ' selected' : '');
+      card.innerHTML = `<div class="card-icon">${opt.emoji || ''}</div><div class="card-label">${opt.label}</div>${opt.desc ? `<div class="card-desc">${opt.desc}</div>` : ''}`;
+      card.addEventListener('click', () => {
+        state.answers[q.key] = opt.id;
+        grid.querySelectorAll('.card').forEach(c => c.classList.remove('selected'));
+        card.classList.add('selected');
+        spawnParticles(card);
+        // If toolType changed, reset modules
+        if (q.key === 'toolType') {
+          delete state.answers.modules;
+          // Re-render needed — but for now just update state
+        }
+      });
+      grid.appendChild(card);
+    });
+  }
+
+  if (q.type === 'multi') {
+    const container = el.querySelector('#multiCheck');
+    const currentToolType = state.answers.toolType || 'hr';
+    const opts = q.dynamicOptions ? getModuleOptions(currentToolType) : q.options;
+    if (!state.answers[q.key]) state.answers[q.key] = [];
+    const selected = state.answers[q.key] || [];
+    opts.forEach(opt => {
+      const tag = document.createElement('span');
+      tag.className = 'module-tag' + (selected.includes(opt.id) ? ' checked' : '');
+      tag.textContent = `${opt.emoji || ''} ${opt.label}`;
+      tag.addEventListener('click', () => {
+        const idx = selected.indexOf(opt.id);
+        if (idx >= 0) { selected.splice(idx, 1); tag.classList.remove('checked'); }
+        else { selected.push(opt.id); tag.classList.add('checked'); spawnParticles(tag); }
+        state.answers[q.key] = selected;
+      });
+      container.appendChild(tag);
+    });
+  }
+}
+
+// ── Magic Slides ──
+function renderMagicSlide(el, slide) {
+  if (slide.id === 'incantation') {
+    const prompt = buildPrompt();
+    el.innerHTML = `
+      <div class="duoduo excited">
+        <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+        <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+        <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+        <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+        <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+        <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+        <div class="duoduo-robe"></div>
+        <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+      </div>
+      <div class="step-badge">✨ 魔法时刻</div>
+      <div class="slide-subtitle">朵朵正在吟唱喵咒...</div>
+      <div class="incantation-box" id="incantationText"></div>
+    `;
+    // Typewriter
+    const box = el.querySelector('#incantationText');
+    typewriter(box, prompt, 25, () => {
+      const btn = document.createElement('button');
+      btn.className = 'btn mt-md';
+      btn.textContent = '✨ 见证魔法 →';
+      btn.addEventListener('click', () => navigateTo(1));
+      el.appendChild(btn);
+    });
+  } else if (slide.id === 'codegen') {
+    state.generatedCode = generateCode();
+    el.innerHTML = `
+      <div class="duoduo excited">
+        <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+        <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+        <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+        <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+        <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+        <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+        <div class="duoduo-robe"></div>
+        <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+      </div>
+      <div class="step-badge">🔮 魔法阵展开中...</div>
+      <div class="slide-subtitle">代码正在从魔法阵中浮现</div>
+      <div class="code-preview-box" id="codePreviewBox"></div>
+    `;
+    const box = el.querySelector('#codePreviewBox');
+    const codeSample = state.generatedCode.substring(0, 400) + '...';
+    typewriter(box, codeSample, 12, () => {
+      state.magicDone = true;
+      const btn = document.createElement('button');
+      btn.className = 'btn mt-md';
+      btn.textContent = '👀 看看造物 →';
+      btn.addEventListener('click', () => navigateTo(1));
+      el.appendChild(btn);
+    });
+  } else if (slide.id === 'preview') {
+    el.innerHTML = `
+      <div class="duoduo excited">
+        <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+        <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+        <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+        <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+        <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+        <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+        <div class="duoduo-robe"></div>
+        <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+      </div>
+      <div class="step-badge">🎉 造物降临！</div>
+      <div class="slide-subtitle" style="margin-bottom:4px;">你的应用已经诞生，试试看吧～</div>
+      <div class="iframe-wrapper" id="previewIframe"></div>
+      <div class="source-accordion">
+        <button class="source-toggle" id="sourceToggle">📜 查看喵咒书页（源代码）</button>
+        <div class="source-content" id="sourceContent">${escapeHtml(state.generatedCode)}</div>
+      </div>
+    `;
+    // Render iframe
+    const wrapper = el.querySelector('#previewIframe');
+    const iframe = document.createElement('iframe');
+    iframe.srcdoc = state.generatedCode;
+    wrapper.appendChild(iframe);
+    // Toggle source
+    const toggle = el.querySelector('#sourceToggle');
+    const source = el.querySelector('#sourceContent');
+    toggle.addEventListener('click', () => {
+      source.classList.toggle('open');
+      toggle.textContent = source.classList.contains('open') ? '📜 收起喵咒书页' : '📜 查看喵咒书页（源代码）';
+    });
+    // Spawn lots of particles
+    for (let i = 0; i < 8; i++) {
+      magicTimers.push(setTimeout(() => spawnParticles(wrapper), i * 100));
+    }
+  }
+}
+
+// ── Outro Slide ──
+function renderOutroSlide(el) {
+  el.innerHTML = `
+    <div class="duoduo happy">
+      <div class="duoduo-ear-l"><div class="duoduo-ear-inner-l"></div></div>
+      <div class="duoduo-ear-r"><div class="duoduo-ear-inner-r"></div></div>
+      <div class="duoduo-face"></div><div class="duoduo-tabby"></div>
+      <div class="duoduo-eyes-l"></div><div class="duoduo-eyes-r"></div>
+      <div class="duoduo-nose"></div><div class="duoduo-mouth"></div>
+      <div class="duoduo-paw-l"></div><div class="duoduo-paw-r"></div>
+      <div class="duoduo-robe"></div>
+      <div class="duoduo-wand"><div class="duoduo-wand-tip"></div></div>
+    </div>
+    <div class="slide-title" style="font-size:1.6rem;">🐱 喵法使，恭喜毕业！</div>
+    <div class="slide-subtitle">
+      记住朵朵的话：<br>
+      <strong>最好的喵咒，就是清楚的描述。</strong><br><br>
+      去试试真正的 AI 工具吧：<br>
+      🧙‍♂️ Claude Code · Cursor · GitHub Copilot<br><br>
+      <em>灵码工坊的门永远为你敞开～</em>
+    </div>
+    <button class="btn mt-md" id="restartBtn">🔄 再来一局</button>
+  `;
+  el.querySelector('#restartBtn').addEventListener('click', () => {
+    state.currentSlide = 0;
+    state.projectType = null;
+    state.answers = {};
+    state.generatedCode = '';
+    state.magicDone = false;
+    navigateTo(0);
+  });
+}
+
+// ========================================
+// NAVIGATION & PROGRESS
+// ========================================
+function getSlides() { return getEffectiveSlides(); }
+
+function navigateTo(delta) {
+  const slides = getSlides();
+  const newIdx = state.currentSlide + delta;
+  if (newIdx < 0 || newIdx >= slides.length) return;
+  state.direction = delta;
+  state.currentSlide = newIdx;
+  renderSlide(slides[newIdx], newIdx, slides.length);
+}
+
+function renderNav(idx, total) {
+  navRow.innerHTML = '';
+  if (idx > 0) {
+    // Don't show back button during magic auto-advance phases
+    const slide = getSlides()[idx];
+    if (slide.phase !== PHASES.MAGIC || slide.id === 'preview') {
+      const back = document.createElement('button');
+      back.className = 'btn btn-secondary btn-small';
+      back.textContent = '← 上一步';
+      back.addEventListener('click', () => navigateTo(-1));
+      navRow.appendChild(back);
+    }
+  }
+  if (idx < total - 1) {
+    const slide = getSlides()[idx];
+    // Don't show next during magic auto-advance
+    if (slide.phase !== PHASES.MAGIC || slide.id === 'preview') {
+      const next = document.createElement('button');
+      next.className = 'btn btn-small';
+      next.textContent = '下一步 →';
+      // Validate answer exists for question slides
+      if (slide.type === 'question') {
+        next.addEventListener('click', () => {
+          const ans = state.answers[slide.data.key];
+          const optional = slide.data.optional;
+          if (!optional && (!ans || (Array.isArray(ans) && ans.length === 0) || ans === '')) {
+            next.style.animation = 'none';
+            next.offsetHeight;
+            next.style.animation = 'shake 0.4s ease';
+            return;
+          }
+          navigateTo(1);
+        });
+      } else {
+        next.addEventListener('click', () => navigateTo(1));
+      }
+      navRow.appendChild(next);
+    }
+  }
+}
+
+function renderProgress(idx, total) {
+  const slides = getSlides();
+  // Map to 6 phases
+  const phases = [PHASES.INTRO, PHASES.INTRO, PHASES.INTRO, PHASES.CHOOSE, PHASES.QUESTIONS, PHASES.MAGIC, PHASES.TRUTH, PHASES.OUTRO];
+  // Simpler: use 6 candles for 6 phases
+  const currentPhase = slides[idx]?.phase ?? 0;
+  let html = '';
+  const phaseNames = ['', '入门', '选造物', '喵咒', '魔法', '真相', '启程'];
+  for (let p = 0; p <= 5; p++) {
+    let cls = '';
+    if (p < currentPhase) cls = 'done';
+    else if (p === currentPhase) cls = 'active';
+    html += `<div class="progress-candle ${cls}" title="${phaseNames[p+1] || ''}"></div>`;
+  }
+  progressBar.innerHTML = html;
+}
+
+// Shake animation injection
+const shakeStyle = document.createElement('style');
+shakeStyle.textContent = '@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}';
+document.head.appendChild(shakeStyle);
+
+// ========================================
+// PARTICLES
+// ========================================
+function spawnParticles(el) {
+  const rect = el.getBoundingClientRect();
+  const cx = rect.left + rect.width / 2;
+  const cy = rect.top + rect.height / 2;
+  for (let i = 0; i < 6; i++) {
+    const particle = document.createElement('div');
+    particle.className = 'particle';
+    const angle = Math.random() * Math.PI * 2;
+    const dist = 30 + Math.random() * 50;
+    particle.style.cssText = `
+      left: ${cx}px; top: ${cy}px;
+      --px: ${Math.cos(angle) * dist}px;
+      --py: ${Math.sin(angle) * dist - 20}px;
+      width: ${3 + Math.random() * 5}px;
+      height: ${3 + Math.random() * 5}px;
+      background: ${Math.random() > 0.5 ? 'var(--color-magic)' : 'var(--color-accent)'};
+    `;
+    document.body.appendChild(particle);
+    setTimeout(() => particle.remove(), 800);
+  }
+}
+
+// ========================================
+// TYPEWRITER
+// ========================================
+function typewriter(el, text, speed, onDone) {
+  el.textContent = '';
+  let i = 0;
+  function tick() {
+    if (i < text.length) {
+      el.textContent += text[i];
+      i++;
+      el.scrollTop = el.scrollHeight;
+      const t = setTimeout(tick, speed + Math.random() * 20);
+      magicTimers.push(t);
+    } else if (onDone) {
+      onDone();
+    }
+  }
+  tick();
+}
+
+// ========================================
+// PROMPT BUILDER
+// ========================================
+function buildPrompt() {
+  const a = state.answers;
+  const pt = state.projectType;
+  if (pt === 'homepage') {
+    return `✨ 喵咒吟唱中...\n\n我想要一个个人主页。\n\n我叫《${a.name || '未命名'}》，\n主题色用 ${a.color || '自定义'} 风格，\n页面上要有 ${(a.sections || []).join('、') || '自我介绍'} 这些内容，\n整体风格是 ${a.style || '极简'} 的。\n${a.slogan ? `我的 Slogan：「${a.slogan}」\n` : ''}\n请帮我生成一个完整的网页吧～ 🐱`;
+  }
+  if (pt === 'todo') {
+    return `✨ 喵咒吟唱中...\n\n我想要一个待办清单应用。\n\n名字叫《${a.listName || '我的清单'}》，\n主题色用 ${a.color || '默认'} 色，\n要有 ${(a.features || []).join('、') || '基础功能'}，\n背景风格是 ${a.bgStyle || '纯色'}，\n${a.easterEgg ? `加一个小彩蛋：${a.easterEgg}\n` : ''}\n请帮我生成吧～ 🐱`;
+  }
+  if (pt === 'rps') {
+    return `✨ 喵咒吟唱中...\n\n我想要一个猜拳对决游戏。\n\n主题是 ${a.theme || '经典'} 风格，\n对战模式：${a.mode || '三局两胜'}，\n动画用 ${a.animStyle || '弹跳'} 效果，\n${a.winFx ? `赢了会${a.winFx}\n` : ''}AI 对手是${a.aiPersona || '随机'}性格，\n${a.leaderboard ? `记录${a.leaderboard}` : ''}\n请帮我生成吧～ ✊🐱`;
+  }
+  if (pt === 'office') {
+    return `✨ 喵咒吟唱中...\n\n我想要一个办公效率工具。\n\n类型是 ${a.toolType || '通用'}，\n我叫《${a.userName || '未命名'}》，角色是 ${a.role || '职场人'}，\n界面用 ${a.uiStyle || '清爽'} 风格，\n功能模块：${(a.modules || []).join('、') || '基础功能'}，\n${a.motto ? `工作格言：「${a.motto}」\n` : ''}\n请帮我生成吧～ 💼🐱`;
+  }
+  return '✨ 喵咒吟唱中...';
+}
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+// ========================================
+// CODE GENERATION — 4 TEMPLATES
+// ========================================
+function generateCode() {
+  const a = state.answers;
+  const pt = state.projectType;
+  if (pt === 'homepage') return generateHomepage(a);
+  if (pt === 'todo') return generateTodo(a);
+  if (pt === 'rps') return generateRPS(a);
+  if (pt === 'office') return generateOffice(a);
+  return '<html><body>喵？出错了</body></html>';
+}
+
+// ── Homepage ──
+function generateHomepage(a) {
+  const name = a.name || '未命名';
+  const colorId = a.color || 'sakura';
+  const colors = {
+    sakura: { bg: '#fff5f5', card: '#ffffff', accent: '#e8a0b4', text: '#4a3040', muted: '#8b7078' },
+    forest: { bg: '#f5faf7', card: '#ffffff', accent: '#7ec8a8', text: '#2d3a30', muted: '#6b8070' },
+    ocean:  { bg: '#eef7fb', card: '#ffffff', accent: '#6db3ce', text: '#1e3a4a', muted: '#607882' },
+    sunset: { bg: '#fef6f0', card: '#ffffff', accent: '#e8a87c', text: '#4a3028', muted: '#8b7060' },
+  }[colorId] || colors.sakura;
+  const sections = a.sections || ['about'];
+  const style = a.style || 'minimal';
+  const slogan = a.slogan || '';
+  const social = a.social || [];
+  const avatar = a.avatar || 'letter';
+
+  const sectionHTML = [];
+  if (sections.includes('about')) sectionHTML.push(`<section class="sec"><h2>👋 关于我</h2><p>你好！我是 <strong>${name}</strong>，欢迎来到我的主页。${slogan ? '「' + slogan + '」' : '热爱生活，热爱创造。'}</p></section>`);
+  if (sections.includes('skills')) sectionHTML.push(`<section class="sec"><h2>🏷️ 技能</h2><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>设计</span><span>写作</span></div></section>`);
+  if (sections.includes('projects')) sectionHTML.push(`<section class="sec"><h2>📁 项目</h2><div class="proj-card">🌟 项目一：个人网站</div><div class="proj-card">🌟 项目二：待办清单</div></section>`);
+  if (sections.includes('contact')) sectionHTML.push(`<section class="sec"><h2>📬 联系我</h2><p>📧 hello@example.com</p></section>`);
+  if (sections.includes('motto')) sectionHTML.push(`<section class="sec motto-sec"><blockquote>${slogan || 'Live the life you love.'}</blockquote></section>`);
+
+  const socialHTML = social.length ? `<div class="social-links">${social.map(s => `<a href="#" class="social-link">${s}</a>`).join('')}</div>` : '';
+
+  const avatarHTML = avatar === 'letter' ? `<div class="avatar letter">${name[0]}</div>`
+    : avatar === 'emoji' ? `<div class="avatar emoji">😺</div>`
+    : `<div class="avatar gradient"></div>`;
+
+  const styleCSS = style === 'minimal' ? `body{font-family:system-ui;}` :
+    style === 'playful' ? `body{font-family:'Comic Sans MS',cursive;}*{border-radius:12px!important;}` :
+    style === 'business' ? `body{font-family:'Helvetica Neue',sans-serif;}` :
+    `body{font-family:Georgia,serif;}`;
+
+  return `<!DOCTYPE html>
+<html lang="zh">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>${name}的主页</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:${colors.bg};color:${colors.text};${styleCSS}min-height:100vh;display:flex;justify-content:center;padding:20px;}
+.container{max-width:640px;width:100%;}
+header{text-align:center;padding:40px 0 20px;}
+.avatar{width:80px;height:80px;border-radius:50%;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:2rem;}
+.avatar.letter{background:${colors.accent};color:#fff;font-weight:bold;}
+.avatar.emoji{background:#f0e0d0;font-size:2.5rem;}
+.avatar.gradient{background:linear-gradient(135deg,${colors.accent},#f4c542);}
+h1{font-size:1.8rem;margin-bottom:4px;color:${colors.text};}
+.tagline{color:${colors.muted};font-size:0.95rem;margin-bottom:12px;}
+.sec{background:${colors.card};padding:20px;margin:12px 0;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.04);}
+.sec h2{font-size:1.1rem;margin-bottom:8px;color:${colors.accent};}
+.tags{display:flex;flex-wrap:wrap;gap:6px;}
+.tags span{background:${colors.bg};padding:4px 12px;border-radius:16px;font-size:0.85rem;}
+.proj-card{background:${colors.bg};padding:10px 14px;border-radius:8px;margin:6px 0;font-size:0.9rem;}
+blockquote{border-left:3px solid ${colors.accent};padding-left:12px;color:${colors.muted};font-style:italic;}
+.social-links{display:flex;gap:10px;justify-content:center;padding:10px 0;}
+.social-link{color:${colors.accent};text-decoration:none;padding:4px 12px;border:1px solid ${colors.accent};border-radius:16px;font-size:0.85rem;}
+</style></head>
+<body>
+<div class="container">
+<header>${avatarHTML}<h1>${name}</h1>${slogan ? `<p class="tagline">「${slogan}」</p>` : ''}${socialHTML}</header>
+${sectionHTML.join('\n')}
+</div></body></html>`;
+}
+
+// ── Todo ──
+function generateTodo(a) {
+  const name = a.listName || '我的清单';
+  const colorId = a.color || 'mint';
+  const colorsMap = {
+    mint:     { bg: '#f5faf7', accent: '#7ec8a8', text: '#2d3a30', card: '#fff' },
+    lavender: { bg: '#f7f5fb', accent: '#b8a9d4', text: '#3a3050', card: '#fff' },
+    coral:    { bg: '#fef8f6', accent: '#f0a090', text: '#4a3030', card: '#fff' },
+    slate:    { bg: '#f4f6f9', accent: '#8ea4b8', text: '#2a3040', card: '#fff' },
+  };
+  const c = colorsMap[colorId] || colorsMap.mint;
+  const features = a.features || [];
+  const hasStorage = features.includes('storage');
+  const hasDeadline = features.includes('deadline');
+  const hasCategory = features.includes('category');
+  const hasPriority = features.includes('priority');
+  const bgStyle = a.bgStyle || 'solid';
+  const completeFx = a.completeFx || 'strikethrough';
+  const easterEgg = a.easterEgg || 'quote';
+  const sampleCount = parseInt(a.sampleItems) || 3;
+
+  const bgCSS = bgStyle === 'gradient' ? `background:linear-gradient(135deg,${c.bg},#fff);` :
+    bgStyle === 'grid' ? `background-image:linear-gradient(rgba(0,0,0,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,0.03) 1px,transparent 1px);background-size:20px 20px;` :
+    bgStyle === 'cork' ? `background:#d4b896;` :
+    `background:${c.bg};`;
+
+  const storageJS = hasStorage ? `
+function save(){localStorage.setItem('miaole-todos',JSON.stringify(todos));}
+function load(){var d=localStorage.getItem('miaole-todos');if(d)todos=JSON.parse(d);}
+window.addEventListener('load',function(){load();render();});` : '';
+
+  const deadlineHTML = hasDeadline ? `<input class="deadline" type="date" id="deadlineInput">` : '';
+  const categoryHTML = hasCategory ? `<select class="category" id="categorySelect"><option>全部</option><option>工作</option><option>生活</option><option>学习</option></select>` : '';
+
+  const priorityJS = hasPriority ? `todos.push({text:t,cat:cat,done:false,priority:priority,id:Date.now()});` : `todos.push({text:t,cat:cat,done:false,id:Date.now()});`;
+
+  const completeJS = completeFx === 'fade' ? `todos[i].done=!todos[i].done;render();${hasStorage?'save();':''}` :
+    completeFx === 'star' ? `todos[i].done=!todos[i].done;render();var s=document.createElement('div');s.textContent='⭐';s.style.cssText='position:fixed;top:50%;left:50%;font-size:3rem;animation:starPop 0.6s forwards;pointer-events:none;';document.body.appendChild(s);setTimeout(function(){s.remove();},600);return;` :
+    completeFx === 'meow' ? `todos[i].done=!todos[i].done;render();var m=document.createElement('div');m.textContent='🐱 喵～完成啦！';m.style.cssText='position:fixed;top:40%;left:50%;transform:translate(-50%,-50%);font-size:2rem;animation:meowPop 0.8s forwards;pointer-events:none;z-index:99;';document.body.appendChild(m);setTimeout(function(){m.remove();},800);` :
+    `todos[i].done=!todos[i].done;`;
+
+  const quotes = ['「今天的努力是明天的底气」— 朵朵', '「完成比完美重要」', '「一步一步来，小确幸」', '「你已经很棒了！」', '「喵～继续加油！」'];
+  const eggHTML = easterEgg === 'quote' ? `<div class="quote" id="dailyQuote">${quotes[Math.floor(Math.random()*quotes.length)]}</div>` :
+    easterEgg === 'pomodoro' ? `<div class="pomodoro"><button onclick="startPomodoro()">🍅 番茄钟</button><span id="timer"></span></div>` :
+    easterEgg === 'streak' ? `<div class="streak">🔥 已完成 <span id="streakCount">0</span> 项</div>` :
+    easterEgg === 'duoduo' ? `<div class="duoduo-msg">🐱 朵朵在看着你，加油！</div>` : '';
+
+  return `<!DOCTYPE html>
+<html lang="zh"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>${name}</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{${bgCSS}color:${c.text};font-family:system-ui;min-height:100vh;padding:20px;display:flex;justify-content:center;}
+.container{max-width:480px;width:100%;}
+h1{text-align:center;font-size:1.4rem;margin:16px 0;color:${c.accent};}
+.add-row{display:flex;gap:8px;margin-bottom:12px;}
+.add-row input{flex:1;padding:10px;border:2px solid #ddd;border-radius:8px;font-size:1rem;outline:none;}
+.add-row input:focus{border-color:${c.accent};}
+.add-row button{padding:10px 18px;background:${c.accent};color:#fff;border:none;border-radius:8px;cursor:pointer;font-size:1rem;}
+.todo-item{display:flex;align-items:center;gap:10px;padding:12px;background:${c.card};margin:6px 0;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.04);}
+.todo-item.done .todo-text{text-decoration:line-through;color:#aaa;}
+.todo-text{flex:1;}
+.del-btn{background:none;border:none;color:#e88;cursor:pointer;font-size:1.1rem;}
+${deadlineHTML ? '.deadline{padding:6px;border:1px solid #ddd;border-radius:6px;font-size:0.85rem;}' : ''}
+${categoryHTML ? '.category{padding:6px;border:1px solid #ddd;border-radius:6px;font-size:0.85rem;}' : ''}
+${easterEgg === 'quote' ? '.quote{text-align:center;padding:12px;color:'+c.accent+';font-style:italic;font-size:0.9rem;}' : ''}
+${easterEgg === 'pomodoro' ? '.pomodoro{text-align:center;padding:8px;}.pomodoro button{padding:8px 16px;border-radius:20px;border:none;background:'+c.accent+';color:#fff;cursor:pointer;}' : ''}
+@keyframes starPop{0%{opacity:1;transform:translate(-50%,-50%) scale(1);}50%{transform:translate(-50%,-50%) scale(1.5) rotate(180deg);}100%{opacity:0;transform:translate(-50%,-50%) scale(0.5);}}
+@keyframes meowPop{0%{opacity:1;transform:translate(-50%,-50%) scale(0.3);}50%{transform:translate(-50%,-50%) scale(1.3);}100%{opacity:0;transform:translate(-50%,-50%) scale(1);}}
+</style></head><body>
+<div class="container">
+<h1>📋 ${name}</h1>
+${eggHTML}
+<div class="add-row"><input id="todoInput" type="text" placeholder="添加新事项..." autocomplete="off"><button onclick="addTodo()">＋</button></div>
+<div id="todoList"></div></div>
+<script>
+var todos=[];
+${storageJS}
+function addTodo(){var t=document.getElementById('todoInput').value.trim();if(!t)return;var cat='';${hasCategory?'cat=document.getElementById(\"categorySelect\").value;':''}${hasPriority?'var priority=document.getElementById(\"prioritySelect\")?document.getElementById(\"prioritySelect\").value:\"normal\";':''}${priorityJS}document.getElementById('todoInput').value='';render();${hasStorage?'save();':''}}
+function toggleTodo(i){${completeJS}render();${hasStorage?'save();':''}}
+function delTodo(i){todos.splice(i,1);render();${hasStorage?'save();':''}}
+function render(){var html='';todos.forEach(function(t,i){html+='<div class=\"todo-item'+(t.done?' done':'')+'\" onclick=\"toggleTodo('+i+')\"><span>'+(t.done?'✅':'⬜')+'</span><span class=\"todo-text\">'+t.text+'</span><button class=\"del-btn\" onclick=\"event.stopPropagation();delTodo('+i+')\">✕</button></div>';});document.getElementById('todoList').innerHTML=html||'<p style=\"text-align:center;color:#aaa;padding:20px;\">✨ 来添加第一个事项吧～</p>';${easterEgg==='streak'?'document.getElementById(\'streakCount\').textContent=todos.filter(function(t){return t.done;}).length;':''}}
+${easterEgg==='pomodoro'?'var pomoTimer;function startPomodoro(){var m=25,s=0;clearInterval(pomoTimer);document.getElementById(\"timer\").textContent=\"25:00\";pomoTimer=setInterval(function(){if(s===0){if(m===0){clearInterval(pomoTimer);document.getElementById(\"timer\").textContent=\"完成!\";return;}m--;s=59;}else{s--;}document.getElementById(\"timer\").textContent=m+\":\"+(s<10?\"0\":\"\")+s;},1000);}':''}
+${sampleCount>0?`todos=[${Array.from({length:sampleCount},(_,i)=>`{text:'示例事项 ${i+1}：试试打勾或删除我吧～',done:false,id:${i}}`).join(',')}];`:''}
+render();
+<\/script></body></html>`;
+}
+
+// ── Rock Paper Scissors ──
+function generateRPS(a) {
+  const theme = a.theme || 'classic';
+  const mode = a.mode || 'bo3';
+  const animStyle = a.animStyle || 'bounce';
+  const winFx = a.winFx || 'confetti';
+  const aiPersona = a.aiPersona || 'random';
+  const leaderboard = a.leaderboard || 'yes';
+
+  const themes = {
+    classic: { moves: ['✊','✋','✌️'], names: ['石头','剪刀','布'] },
+    magic:   { moves: ['🔥','💧','🌿'], names: ['火焰','水流','藤蔓'] },
+    cat:     { moves: ['🐾','🐟','🧶'], names: ['喵爪','鱼骨','毛线球'] },
+  };
+  const t = themes[theme];
+
+  const modeJS = mode === 'bo3' ? `if(pScore>=2||cScore>=2){endGame(pScore>cScore);return;}` :
+    mode === 'timed' ? `if(timeLeft<=0){endGame(pScore>0);return;}` : '';
+
+  const aiJS = aiPersona === 'rocky' ? `var cpuMove=0;if(Math.random()<0.3)cpuMove=Math.floor(Math.random()*3);` :
+    aiPersona === 'smart' ? `var cpuMove;if(playerHistory.length>=2&&playerHistory[playerHistory.length-1]===playerHistory[playerHistory.length-2]){cpuMove=(playerHistory[playerHistory.length-1]+1)%3;}else{cpuMove=Math.floor(Math.random()*3);}` :
+    `var cpuMove=Math.floor(Math.random()*3);`;
+
+  const lbHTML = leaderboard !== 'no' ? `<div class="scoreboard">${leaderboard==='yes'?'👑 最高分：<span id="highScore">0</span>':'🔥 连胜：<span id="streakCount">0</span>'}</div>` : '';
+
+  return `<!DOCTYPE html>
+<html lang="zh"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>喵拳对决</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:linear-gradient(135deg,#1a1028,#2d1b4e);color:#fff;font-family:system-ui;min-height:100vh;display:flex;justify-content:center;align-items:center;text-align:center;padding:16px;}
+.container{max-width:400px;width:100%;}
+h1{font-size:1.6rem;margin-bottom:8px;}
+.moves{display:flex;gap:12px;justify-content:center;margin:20px 0;}
+.move-btn{width:72px;height:72px;font-size:2.2rem;border-radius:16px;border:2px solid rgba(255,255,255,0.2);background:rgba(255,255,255,0.08);cursor:pointer;transition:all 0.2s;}
+.move-btn:hover{transform:scale(1.1);border-color:#f4c542;box-shadow:0 0 20px rgba(244,197,66,0.3);}
+.move-btn:active{transform:scale(0.95);}
+.arena{display:flex;justify-content:space-around;align-items:center;margin:16px 0;font-size:3rem;min-height:80px;}
+.vs{font-size:1.5rem;opacity:0.6;}
+.result{font-size:1.1rem;margin:8px 0;min-height:28px;}
+.score{display:flex;justify-content:center;gap:32px;font-size:1rem;}
+${lbHTML?'.scoreboard{margin-top:12px;font-size:0.9rem;opacity:0.8;}':''}
+.confetti{position:fixed;pointer-events:none;font-size:2rem;animation:confettiFall 1.5s forwards;}
+@keyframes confettiFall{0%{opacity:1;transform:translateY(0) rotate(0);}100%{opacity:0;transform:translateY(200px) rotate(360deg);}}
+@keyframes meowPop{0%{opacity:1;transform:translate(-50%,-50%) scale(0.3);}50%{transform:translate(-50%,-50%) scale(1.3);}100%{opacity:0;transform:translate(-50%,-50%) scale(1);}}
+@keyframes bounceAnim{0%,100%{transform:scale(1)}50%{transform:scale(1.3)}}
+.bounce{animation:bounceAnim 0.4s ease;}
+</style></head><body>
+<div class="container">
+<h1>🐱 喵拳对决</h1>
+<p>${t.moves.join(' ')} ${t.names.join(' · ')}</p>
+<div class="arena"><span id="playerShow">❓</span><span class="vs">VS</span><span id="cpuShow">❓</span></div>
+<div class="moves">${t.moves.map((m,i)=>`<button class="move-btn" onclick="play(${i})">${m}</button>`).join('')}</div>
+<div class="result" id="result"></div>
+<div class="score">🧑 <span id="playerScore">0</span> : <span id="cpuScore">0</span> 🤖</div>
+${lbHTML}
+${mode==='timed'?'<div style="margin-top:8px;">⏱️ <span id="timer">30</span> 秒</div>':''}
+</div>
+<script>
+var pScore=0,cScore=0,playerHistory=[],round=0,timeLeft=30,timerId=null,highScore=0,streak=0;
+${leaderboard!=='no'?`var saved=localStorage.getItem('miaole-rps-high');if(saved)highScore=parseInt(saved)||0;document.getElementById('highScore')&&(document.getElementById('highScore').textContent=highScore);document.getElementById('streakCount')&&(document.getElementById('streakCount').textContent=streak);`:''}
+${mode==='timed'?`timerId=setInterval(function(){timeLeft--;document.getElementById('timer').textContent=timeLeft;if(timeLeft<=0){endGame(pScore>0);}},1000);`:''}
+function play(playerMove){
+  ${aiJS}
+  var cpu=cpuMove;
+  var pEl=document.getElementById('playerShow'),cEl=document.getElementById('cpuShow');
+  pEl.textContent=${JSON.stringify(t.moves)}[0];cEl.textContent=${JSON.stringify(t.moves)}[0];
+  ${animStyle==='bounce'?`pEl.classList.add('bounce');cEl.classList.add('bounce');setTimeout(function(){pEl.classList.remove('bounce');cEl.classList.remove('bounce');},400);`:''}
+  setTimeout(function(){
+    pEl.textContent=${JSON.stringify(t.moves)}[playerMove];
+    cEl.textContent=${JSON.stringify(t.moves)}[cpu];
+    var result=(playerMove-cpu+3)%3;
+    var msg='';
+    if(result===0)msg='🤝 平局！';
+    else if(result===1){msg='😿 你输了...';cScore++;}
+    else{msg='🎉 你赢了！';pScore++;${winFx==='confetti'?'for(var i=0;i<12;i++){var c=document.createElement(\"div\");c.className=\"confetti\";c.textContent=[\"🎊\",\"⭐\",\"✨\",\"🌟\"][i%4];c.style.left=Math.random()*100+\"%\";c.style.top=\"-20px\";c.style.animationDelay=Math.random()*0.5+\"s\";document.body.appendChild(c);setTimeout(function(){c.remove();},1500);}':winFx==='meow'?'var m=document.createElement("div");m.textContent="🐱 喵～赢了！";m.style.cssText="position:fixed;top:30%;left:50%;transform:translate(-50%,-50%);font-size:2.5rem;animation:meowPop 0.8s forwards;pointer-events:none;z-index:99;";document.body.appendChild(m);setTimeout(function(){m.remove();},800);':winFx==='ding'?'':''}}
+    document.getElementById('result').textContent=msg;
+    document.getElementById('playerScore').textContent=pScore;
+    document.getElementById('cpuScore').textContent=cScore;
+    playerHistory.push(playerMove);
+    round++;
+    ${modeJS}
+    ${leaderboard==='yes'?`var hs=Math.max(pScore,highScore);if(hs>highScore){highScore=hs;localStorage.setItem('miaole-rps-high',highScore);document.getElementById('highScore')&&(document.getElementById('highScore').textContent=highScore);}`:''}
+    ${leaderboard==='streak'?`if(result===2)streak++;else if(result===1)streak=0;document.getElementById('streakCount')&&(document.getElementById('streakCount').textContent=streak);`:''}
+  },500);
+}
+function endGame(won){
+  ${mode==='timed'?'clearInterval(timerId);':''}
+  document.getElementById('result').textContent=won?'🏆 你赢了！不愧是喵法使！':'😿 下次加油！朵朵给你打气～';
+}
+<\/script></body></html>`;
+}
+
+// ── Office ──
+function generateOffice(a) {
+  const toolType = a.toolType || 'hr';
+  const userName = a.userName || '职场人';
+  const role = a.role || 'other';
+  const uiStyle = a.uiStyle || 'light';
+  const modules = a.modules || [];
+  const hasStorage = a.storage === 'yes';
+  const exportFn = a.export || 'none';
+  const motto = a.motto || '';
+
+  const ui = {
+    light: { bg: '#f9f9f6', card: '#fff', accent: '#607d8b', text: '#333', muted: '#888' },
+    blue:  { bg: '#f0f4f8', card: '#fff', accent: '#3b6fa0', text: '#1e2d3d', muted: '#6b8299' },
+    dark:  { bg: '#1a1d23', card: '#252830', accent: '#7eb8da', text: '#d0d4dc', muted: '#888' },
+    warm:  { bg: '#fef7e0', card: '#fffef5', accent: '#c08552', text: '#3d2b1f', muted: '#8b7355' },
+  }[uiStyle] || ui.light;
+
+  const storageJS = hasStorage ? `
+function saveData(){localStorage.setItem('miaole-office',JSON.stringify(officeData));}
+function loadData(){var d=localStorage.getItem('miaole-office');if(d)officeData=JSON.parse(d);}
+window.addEventListener('load',function(){loadData();renderAll();});` : '';
+
+  // Build module content based on toolType
+  let moduleHTML = '';
+  let moduleJS = '';
+
+  if (toolType === 'hr') {
+    if (modules.includes('interview')) moduleHTML += `<div class="panel"><h3>📅 面试排期</h3><div class="list" id="interviewList"></div><div class="add-row"><input id="interviewInput" placeholder="候选人 + 时间"><button onclick="addItem('interview')">＋</button></div></div>`;
+    if (modules.includes('onboarding')) moduleHTML += `<div class="panel"><h3>✅ 入职清单</h3><div class="checklist" id="onboardingList"></div><div class="add-row"><input id="onboardingInput" placeholder="新事项"><button onclick="addItem('onboarding')">＋</button></div></div>`;
+    if (modules.includes('birthday')) moduleHTML += `<div class="panel"><h3>🎂 员工生日</h3><div class="list" id="birthdayList"></div><div class="add-row"><input id="birthdayInput" placeholder="姓名 + 日期"><button onclick="addItem('birthday')">＋</button></div></div>`;
+    if (modules.includes('attendance')) moduleHTML += `<div class="panel"><h3>⚠️ 考勤标记</h3><div class="list" id="attendanceList"></div><div class="add-row"><input id="attendanceInput" placeholder="姓名 + 异常类型"><button onclick="addItem('attendance')">＋</button></div></div>`;
+    if (modules.includes('training')) moduleHTML += `<div class="panel"><h3>📚 培训日程</h3><div class="list" id="trainingList"></div><div class="add-row"><input id="trainingInput" placeholder="课程 + 日期"><button onclick="addItem('training')">＋</button></div></div>`;
+    if (modules.includes('feedback')) moduleHTML += `<div class="panel"><h3>💝 员工心声</h3><div class="list" id="feedbackList"></div><div class="add-row"><input id="feedbackInput" placeholder="留言内容"><button onclick="addItem('feedback')">＋</button></div></div>`;
+  } else if (toolType === 'selection') {
+    if (modules.includes('scoring')) moduleHTML += `<div class="panel"><h3>⭐ 商品评分卡</h3><div class="list" id="scoringList"></div><div class="add-row"><input id="scoringInput" placeholder="商品名 + 分数(1-5)"><button onclick="addItem('scoring')">＋</button></div></div>`;
+    if (modules.includes('competitor')) moduleHTML += `<div class="panel"><h3>📊 竞品对比</h3><div class="list" id="competitorList"></div><div class="add-row"><input id="competitorInput" placeholder="竞品名 + 备注"><button onclick="addItem('competitor')">＋</button></div></div>`;
+    if (modules.includes('trend')) moduleHTML += `<div class="panel"><h3>🔥 趋势标签</h3><div class="tags" id="trendList"></div><div class="add-row"><input id="trendInput" placeholder="标签名"><button onclick="addItem('trend')">＋</button></div></div>`;
+    if (modules.includes('cost')) moduleHTML += `<div class="panel"><h3>💰 成本计算器</h3><div id="costCalc"><p>成本：<input id="costInput" type="number" placeholder="成本价"> 售价：<input id="priceInput" type="number" placeholder="售价"> <button onclick="calcProfit()">计算</button></p><p>利润率：<strong id="profitResult">—</strong></p></div></div>`;
+    if (modules.includes('log')) moduleHTML += `<div class="panel"><h3>📝 选品日志</h3><div class="list" id="logList"></div><div class="add-row"><input id="logInput" placeholder="记录内容"><button onclick="addItem('log')">＋</button></div></div>`;
+    if (modules.includes('inventory')) moduleHTML += `<div class="panel"><h3>📦 库存看板</h3><div class="list" id="inventoryList"></div><div class="add-row"><input id="inventoryInput" placeholder="商品 + 库存量"><button onclick="addItem('inventory')">＋</button></div></div>`;
+  } else if (toolType === 'supplier') {
+    if (modules.includes('matrix')) moduleHTML += `<div class="panel"><h3>📊 评分矩阵</h3><div class="list" id="matrixList"></div><div class="add-row"><input id="matrixInput" placeholder="供应商 + 评分"><button onclick="addItem('matrix')">＋</button></div></div>`;
+    if (modules.includes('contract')) moduleHTML += `<div class="panel"><h3>⏰ 合同提醒</h3><div class="list" id="contractList"></div><div class="add-row"><input id="contractInput" placeholder="合同名 + 到期日"><button onclick="addItem('contract')">＋</button></div></div>`;
+    if (modules.includes('contacts')) moduleHTML += `<div class="panel"><h3>📇 通讯录</h3><div class="list" id="contactsList"></div><div class="add-row"><input id="contactsInput" placeholder="姓名 + 电话"><button onclick="addItem('contacts')">＋</button></div></div>`;
+    if (modules.includes('history')) moduleHTML += `<div class="panel"><h3>📈 报价追踪</h3><div class="list" id="historyList"></div><div class="add-row"><input id="historyInput" placeholder="物料 + 价格 + 日期"><button onclick="addItem('history')">＋</button></div></div>`;
+    if (modules.includes('docs')) moduleHTML += `<div class="panel"><h3>📋 资质文件</h3><div class="list" id="docsList"></div><div class="add-row"><input id="docsInput" placeholder="文件名 + 到期日"><button onclick="addItem('docs')">＋</button></div></div>`;
+    if (modules.includes('review')) moduleHTML += `<div class="panel"><h3>⭐ 合作评价</h3><div class="list" id="reviewList"></div><div class="add-row"><input id="reviewInput" placeholder="供应商 + 评价"><button onclick="addItem('review')">＋</button></div></div>`;
+  }
+
+  return `<!DOCTYPE html>
+<html lang="zh"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>${userName}的办公喵工具</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:${ui.bg};color:${ui.text};font-family:system-ui;min-height:100vh;padding:16px;}
+.container{max-width:640px;margin:0 auto;}
+h1{font-size:1.3rem;color:${ui.accent};margin-bottom:4px;}
+.subtitle{color:${ui.muted};font-size:0.85rem;margin-bottom:16px;}
+.motto{text-align:center;font-style:italic;color:${ui.accent};padding:8px;font-size:0.9rem;}
+.panel{background:${ui.card};padding:14px;margin:10px 0;border-radius:10px;box-shadow:0 1px 6px rgba(0,0,0,0.05);}
+.panel h3{font-size:1rem;margin-bottom:8px;color:${ui.accent};}
+.list div,.checklist div{padding:6px 0;border-bottom:1px solid rgba(0,0,0,0.05);font-size:0.9rem;display:flex;align-items:center;gap:8px;}
+.add-row{display:flex;gap:6px;margin-top:8px;}
+.add-row input{flex:1;padding:8px;border:1px solid #ddd;border-radius:6px;font-size:0.9rem;outline:none;}
+.add-row input:focus{border-color:${ui.accent};}
+.add-row button{padding:8px 14px;background:${ui.accent};color:#fff;border:none;border-radius:6px;cursor:pointer;}
+.del-btn{background:none;border:none;color:#e88;cursor:pointer;margin-left:auto;}
+.tags{display:flex;flex-wrap:wrap;gap:6px;}
+.tags span{background:${ui.bg};padding:4px 10px;border-radius:12px;font-size:0.8rem;}
+</style></head><body>
+<div class="container">
+<h1>🐱 ${userName}的${toolType==='hr'?'HR工作台':toolType==='selection'?'选品决策板':'供应商管理表'}</h1>
+<p class="subtitle">角色：${role==='hr'?'HR':role==='ops'?'运营':role==='supply'?'供应链':role==='purchase'?'采购':role==='manager'?'管理':'职场人'}</p>
+${motto?`<div class="motto">「${motto}」</div>`:''}
+${moduleHTML}
+</div>
+${exportFn==='print'?`<div style="text-align:center;padding:10px;"><button onclick="window.print()" style="padding:8px 20px;background:${ui.accent};color:#fff;border:none;border-radius:8px;cursor:pointer;">🖨️ 打印</button></div>`:''}
+<script>
+var officeData={};
+${storageJS}
+function addItem(key){
+  var inp=document.getElementById(key+'Input');
+  if(!inp||!inp.value.trim())return;
+  if(!officeData[key])officeData[key]=[];
+  officeData[key].push({text:inp.value.trim(),done:false});
+  inp.value='';
+  renderList(key);
+  ${hasStorage?'saveData();':''}
+}
+function toggleItem(key,idx){
+  officeData[key][idx].done=!officeData[key][idx].done;
+  renderList(key);
+  ${hasStorage?'saveData();':''}
+}
+function delItem(key,idx){
+  officeData[key].splice(idx,1);
+  renderList(key);
+  ${hasStorage?'saveData();':''}
+}
+function renderList(key){
+  var list=officeData[key]||[];
+  var el=document.getElementById(key+'List');
+  if(!el)return;
+  el.innerHTML=list.map(function(item,i){
+    return '<div onclick="toggleItem(\"'+key+'\",'+i+')"><span>'+(item.done?'✅':'⬜')+'</span>'+item.text+'<button class="del-btn" onclick="event.stopPropagation();delItem(\"'+key+'\",'+i+')">✕</button></div>';
+  }).join('')||'<div style="color:#aaa;">暂无数据</div>';
+}
+function renderAll(){${modules.map(m=>`renderList('${m}');`).join('')}}
+${modules.includes('cost')?`function calcProfit(){var c=parseFloat(document.getElementById('costInput').value)||0;var p=parseFloat(document.getElementById('priceInput').value)||0;if(c>0&&p>0){var profit=((p-c)/c*100).toFixed(1);document.getElementById('profitResult').textContent=profit+'%';}}`:''}
+renderAll();
+<\/script></body></html>`;
+}
+
+// ========================================
+// INIT
+// ========================================
+
+// Floating stars
+(function(){
+  var container = document.getElementById('floatingStars');
+  if (!container) return;
+  function createStar(){
+    var star = document.createElement('div');
+    star.className = 'floating-star';
+    star.style.left = Math.random() * 100 + '%';
+    star.style.width = (2 + Math.random() * 3) + 'px';
+    star.style.height = star.style.width;
+    star.style.animationDuration = (6 + Math.random() * 10) + 's';
+    star.style.animationDelay = Math.random() * 8 + 's';
+    if (Math.random() > 0.5) star.style.background = 'var(--color-accent)';
+    container.appendChild(star);
+    setTimeout(function(){ star.remove(); }, 16000);
+  }
+  for (var i = 0; i < 15; i++) { setTimeout(createStar, i * 500); }
+  setInterval(createStar, 2000);
+})();
+
+
+// ── Sparkle Trail ──
+(function(){
+  var sparkles = [];
+  var lastSparkle = 0;
+  document.addEventListener('mousemove', function(e) {
+    var now = Date.now();
+    if (now - lastSparkle < 60) return;
+    lastSparkle = now;
+    var s = document.createElement('div');
+    s.className = 'cursor-sparkle';
+    s.style.left = e.clientX + 'px';
+    s.style.top = e.clientY + 'px';
+    // random drift
+    var angle = Math.random() * Math.PI * 2;
+    var dist = 8 + Math.random() * 20;
+    s.style.setProperty('--sx', Math.cos(angle) * dist + 'px');
+    s.style.setProperty('--sy', Math.sin(angle) * dist + 'px');
+    // random color: gold or orange
+    s.style.background = Math.random() > 0.5 ? '#f4c542' : '#e8793e';
+    s.style.width = (2 + Math.random() * 4) + 'px';
+    s.style.height = s.style.width;
+    document.body.appendChild(s);
+    setTimeout(function(){ s.remove(); }, 700);
+  });
+})();
+
+function init() {
+  const slides = getSlides();
+  renderSlide(slides[0], 0, slides.length);
+
+  // Keyboard nav
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+      const slides = getSlides();
+      const slide = slides[state.currentSlide];
+      // Don't keyboard-nav past magic auto-advance
+      if (slide && slide.phase === PHASES.MAGIC && slide.id !== 'preview') return;
+      if (slide && slide.type === 'question') {
+        const ans = state.answers[slide.data.key];
+        const optional = slide.data.optional;
+        if (!optional && (!ans || (Array.isArray(ans) && ans.length === 0) || ans === '')) return;
+      }
+      navigateTo(1);
+    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+      const slides = getSlides();
+      const slide = slides[state.currentSlide];
+      if (slide && slide.phase === PHASES.MAGIC && slide.id !== 'preview') return;
+      navigateTo(-1);
+    }
+  });
+}
+
+init();
+</script>
+</body>
+</html>
